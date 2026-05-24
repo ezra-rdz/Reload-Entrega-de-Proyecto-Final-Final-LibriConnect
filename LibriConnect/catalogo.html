@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibriConnect - Catálogo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-icon">📘</span>
+            <h1>LibriConnect</h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html" class="active">Catálogo</a></li>
+                <li><a href="prestamos.html">Préstamos</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="search-banner">
+        <div class="search-container">
+            <span class="search-icon">🔍</span>
+            <input type="text" placeholder="Buscar por título, autor, género..." class="search-input">
+        </div>
+    </section>
+
+    <main class="catalog-layout">
+        
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h3>Categorías</h3>
+                <ul class="filter-list">
+                    <li><a href="#">Ciencia (12)</a></li>
+                    <li><a href="#">Ficción (34)</a></li>
+                    <li><a href="#">Historia (8)</a></li>
+                </ul>
+            </div>
+            <div class="filter-section">
+                <h3>Disponibilidad</h3>
+                <ul class="filter-list">
+                    <li><a href="#">Disponibles</a></li>
+                    <li><a href="#">En préstamo</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <section class="results-section">
+            <h2 class="section-title">Resultados del Catálogo</h2>
+            
+            <div class="books-grid">
+                <article class="book-card">
+                    <div class="book-cover"></div>
+                    <h4 class="book-title">El Universo en una Cáscara de Nuez</h4>
+                    <button class="add-btn">Añadir Préstamo</button>
+                </article>
+
+                <article class="book-card">
+                    <div class="book-cover"></div>
+                    <h4 class="book-title">Sapiens</h4>
+                    <button class="add-btn">Añadir Préstamo</button>
+                </article>
+
+                <article class="book-card">
+                    <div class="book-cover"></div>
+                    <h4 class="book-title">1984</h4>
+                    <button class="add-btn">Añadir Préstamo</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Contacto</p>
+        <div class="social-icons">
+            <a href="#" class="icon-facebook">f</a>
+            <a href="#" class="icon-twitter">t</a>
+            <a href="#" class="icon-instagram">ig</a>
+        </div>
+    </footer>
+
+</body>
+</html>
